@@ -1,0 +1,22 @@
+{
+  "name": "neighbourhood-due-diligence",
+  "version": "0.1.0",
+  "author": "hytonylee",
+  "category": "real-estate",
+  "skill_type": "intermediate",
+  "behavior": "guided",
+  "security_tier": "community",
+  "description": "Generate a structured neighbourhood due diligence report with research checklist and data source links. Use when evaluating a neighbourhood for buying, renting, investing, or opening a business.",
+  "tags": [
+    "real-estate",
+    "neighbourhood",
+    "due-diligence",
+    "checklist",
+    "investment",
+    "canada",
+    "bc",
+    "family",
+    "commercial"
+  ],
+  "license": "MIT"
+}
