@@ -1,6 +1,6 @@
 # Neighbourhood Due Diligence Report (Claude skill)
 
-Generate a structured, use-case-tailored research checklist for evaluating any Canadian neighbourhood — with direct links to the data sources that matter.
+Generate a structured, use-case-tailored research checklist for evaluating any Canadian neighbourhood in the province of British Columbia — with direct links to the data sources that matter.
 
 ## What this skill does
 
