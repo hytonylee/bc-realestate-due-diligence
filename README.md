@@ -55,3 +55,4 @@ This skill draws on publicly available data from:
 ## Skill file
 
 - `SKILL.md`
+# bc-realestate-due-diligence
